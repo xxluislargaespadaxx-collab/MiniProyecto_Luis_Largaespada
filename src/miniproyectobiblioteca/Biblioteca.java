@@ -70,8 +70,8 @@ public class Biblioteca {
         return horarioAten;
     }
 
-    public void setHorarioAtencion(String horarioAtencion) {
-        this.horarioAten = horarioAtencion;
+    public void setHorarioAtencion(String horarioAten) {
+        this.horarioAten = horarioAten;
     }
 
     public String getTelefono() {
@@ -89,12 +89,12 @@ public class Biblioteca {
     @Override
     public String toString() {
         return "Biblioteca{"
-                + "nombre='" + nombre + '\''
-                + ", direccion='" + direc + '\''
-                + ", capacidad=" + capa
-                + ", cantidadLibros=" + cantLibros
-                + ", horarioAtencion='" + horarioAten + '\''
-                + ", telefono='" + telefono + '\''
+                + "Nombre='" + nombre + '\''
+                + ", Direccion='" + direc + '\''
+                + ", Capacidad=" + capa
+                + ", CantidadLibros=" + cantLibros
+                + ", HorarioAtencion='" + horarioAten + '\''
+                + ", Telefono='" + telefono + '\''
                 + '}';
     }
     public void agregarLibro(Libro libro){

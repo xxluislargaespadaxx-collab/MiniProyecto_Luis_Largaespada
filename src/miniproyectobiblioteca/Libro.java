@@ -10,11 +10,11 @@ public class Libro {
     private double precio;
     private boolean dispo;
 
-    public Libro(String titulo, String autor, String editorial, int numeroPaginas, String genero, double precio) {
+    public Libro(String titulo, String autor, String editorial, int numPag, String genero, double precio) {
         this.titulo = titulo;
         this.autor = autor;
         this.editorial = editorial;
-        this.numPag = numeroPaginas;
+        this.numPag = numPag;
         this.genero = genero;
         this.precio = precio;
         this.dispo = true;
@@ -48,8 +48,8 @@ public class Libro {
         return numPag;
     }
 
-    public void setnumPag(int numeroPaginas) {
-        this.numPag = numeroPaginas;
+    public void setnumPag(int numPag) {
+        this.numPag = numPag;
     }
 
     public String getGenero() {
@@ -72,24 +72,24 @@ public class Libro {
         return dispo;
     }
 
-    public void setdispo(boolean disponible) {
-        this.dispo = disponible;
+    public void setdispo(boolean dispo) {
+        this.dispo = dispo;
     }
 
     @Override
     public String toString() {
         return "Libro{"
-                + "titulo='" + titulo + '\''
-                + ", autor='" + editorial + '\''
-                + ", numero de Paginas=" + numPag
-                + ", genero='" + genero + '\''
-                + ", precio=" + precio
-                + ", disponible=" + dispo
+                + "Titulo='" + titulo + '\''
+                + ", Autor='" + editorial + '\''
+                + ", Numero de Paginas=" + numPag
+                + ", Genero='" + genero + '\''
+                + ", Precio=" + precio
+                + ", Disponible=" + dispo
                 + '}';
     }
 
     public void apliDescuento(double porcen) {
-        this.precio = this.precio * (1 - porcen / 100);
+        this.precio = this.precio * (1 - porcen/100);
         System.out.println("Se aplico " + porcen + "% de descuento. Nuevo precio: $" + this.precio);
     }
 
